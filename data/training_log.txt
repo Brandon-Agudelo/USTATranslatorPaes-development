@@ -1,0 +1,116 @@
+[2026-04-25 14:22:49] === Iniciando fine-tuning NLLB → Nasa Yuwe ===
+[2026-04-25 14:22:49] Construyendo dataset de entrenamiento...
+[2026-04-25 14:22:49] Dataset listo: 586 pares de entrenamiento, 104 de validación.
+[2026-04-25 14:22:49] Cargando tokenizador...
+[2026-04-25 14:22:51] Tokenizador cargado.
+[2026-04-25 14:22:51] Cargando modelo NLLB-200 (puede tardar 1-2 minutos)...
+[2026-04-25 14:22:55] Modelo cargado en: cpu
+[2026-04-25 14:22:55] Iniciando entrenamiento: 5 épocas, LR=3e-05, batch=2, device=cpu
+[2026-04-25 14:22:55] Error durante el entrenamiento: NllbTokenizer has no attribute as_target_tokenizer
+[2026-04-25 14:22:55] Traceback (most recent call last):
+  File "c:\Users\brand\USTATranslatorPaes-development\core\training\trainer.py", line 296, in _run_training
+    for batch_idx, batch in enumerate(train_loader):
+                            ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 801, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "c:\Users\brand\USTATranslatorPaes-development\core\training\trainer.py", line 136, in __getitem__
+    with self.tokenizer.as_target_tokenizer():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 1312, in __getattr__
+    raise AttributeError(f"{self.__class__.__name__} has no attribute {key}")
+AttributeError: NllbTokenizer has no attribute as_target_tokenizer
+
+[2026-04-25 14:23:01] === Iniciando fine-tuning NLLB → Nasa Yuwe ===
+[2026-04-25 14:23:01] Construyendo dataset de entrenamiento...
+[2026-04-25 14:23:01] Dataset listo: 586 pares de entrenamiento, 104 de validación.
+[2026-04-25 14:23:01] Cargando tokenizador...
+[2026-04-25 14:23:02] Tokenizador cargado.
+[2026-04-25 14:23:02] Cargando modelo NLLB-200 (puede tardar 1-2 minutos)...
+[2026-04-25 14:23:03] Modelo cargado en: cpu
+[2026-04-25 14:23:03] Iniciando entrenamiento: 5 épocas, LR=3e-05, batch=2, device=cpu
+[2026-04-25 14:23:03] Error durante el entrenamiento: NllbTokenizer has no attribute as_target_tokenizer
+[2026-04-25 14:23:03] Traceback (most recent call last):
+  File "c:\Users\brand\USTATranslatorPaes-development\core\training\trainer.py", line 296, in _run_training
+    for batch_idx, batch in enumerate(train_loader):
+                            ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 801, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "c:\Users\brand\USTATranslatorPaes-development\core\training\trainer.py", line 136, in __getitem__
+    with self.tokenizer.as_target_tokenizer():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\tokenization_utils_base.py", line 1312, in __getattr__
+    raise AttributeError(f"{self.__class__.__name__} has no attribute {key}")
+AttributeError: NllbTokenizer has no attribute as_target_tokenizer
+
+[2026-05-06 10:20:51] === Iniciando fine-tuning NLLB → Nasa Yuwe ===
+[2026-05-06 10:20:51] Construyendo dataset de entrenamiento...
+[2026-05-06 10:20:51] Dataset listo: 586 pares de entrenamiento, 104 de validación.
+[2026-05-06 10:20:51] Cargando tokenizador...
+[2026-05-06 10:20:53] Tokenizador cargado.
+[2026-05-06 10:20:53] Cargando modelo NLLB-200 (puede tardar 1-2 minutos)...
+[2026-05-06 10:20:54] Modelo cargado en: cpu
+[2026-05-06 10:20:54] Iniciando entrenamiento: 5 épocas, LR=3e-05, batch=2, device=cpu
+[2026-05-06 11:20:40] === Iniciando fine-tuning NLLB → Nasa Yuwe ===
+[2026-05-06 11:20:40] Construyendo dataset de entrenamiento...
+[2026-05-06 11:20:40] Dataset listo: 586 pares de entrenamiento, 104 de validación.
+[2026-05-06 11:20:40] Cargando tokenizador...
+[2026-05-06 11:20:45] Tokenizador cargado.
+[2026-05-06 11:20:45] Cargando modelo NLLB-200 (puede tardar 1-2 minutos)...
+[2026-05-06 11:20:48] Modelo cargado en: cpu
+[2026-05-06 11:20:48] Iniciando entrenamiento: 5 épocas, LR=3e-05, batch=2, device=cpu
+[2026-05-06 11:22:30] === Iniciando fine-tuning NLLB → Nasa Yuwe ===
+[2026-05-06 11:22:30] Construyendo dataset de entrenamiento...
+[2026-05-06 11:22:30] Dataset listo: 586 pares de entrenamiento, 104 de validación.
+[2026-05-06 11:22:30] Cargando tokenizador...
+[2026-05-06 11:22:34] Tokenizador cargado.
+[2026-05-06 11:22:34] Cargando modelo NLLB-200 (puede tardar 1-2 minutos)...
+[2026-05-06 11:22:35] Error durante el entrenamiento: [Errno 22] Invalid argument
+[2026-05-06 11:22:36] Traceback (most recent call last):
+  File "C:\Users\brand\USTATranslatorPaes-development\core\training\trainer.py", line 242, in _run_training
+    model = AutoModelForSeq2SeqLM.from_pretrained(MODEL_BASE_PATH)
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4210, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4339, in _load_pretrained_model
+    loading_info, disk_offload_index = convert_and_load_state_dict_in_model(
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        disk_offload_index=disk_offload_index,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\core_model_loading.py", line 1386, in convert_and_load_state_dict_in_model
+    for first_param_name, mapping in tqdm(param_name_to_load.items(), desc="Loading weights"):
+                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\transformers\utils\logging.py", line 390, in __call__
+    return factory(*args, **kwargs)
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\tqdm\asyncio.py", line 24, in __init__
+    super().__init__(iterable, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\tqdm\std.py", line 1096, in __init__
+    self.sp = self.status_printer(self.fp)
+              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\brand\USTATranslatorPaes-development\.venv\Lib\site-packages\tqdm\std.py", line 448, in status_printer
+    getattr(sys.stderr, 'flush', lambda: None)()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+OSError: [Errno 22] Invalid argument
+

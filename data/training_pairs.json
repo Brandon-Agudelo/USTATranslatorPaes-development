@@ -1,0 +1,4843 @@
+{
+  "metadata": {
+    "total_pairs": 690,
+    "train_pairs": 586,
+    "val_pairs": 104,
+    "dictionary_entries": 157,
+    "version": "1.0"
+  },
+  "train": [
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: dar un paso",
+      "target": "Chavi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "como (adverbio\n\n(español) como, ¿cómo?)",
+      "target": "ma'wẽ",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice el riachuelo?",
+      "target": "yu’le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Comprometida (la novia/comprometida)",
+      "target": "iimi’ya’ passa",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "puŋga",
+      "target": "Vomitando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice la manteca?",
+      "target": "mdeegá",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wagas yuwe",
+      "target": "Español",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "pagay-",
+      "target": "Mirar arriba",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Se cayó?",
+      "target": "wete",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Calle",
+      "target": "clliicjun",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Humedo",
+      "target": "le’le",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice dar varios pasos?",
+      "target": "chavi’vi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Dormilon (adjetivo que explica que una persona duerme mucho)",
+      "target": "denzh",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "üse",
+      "target": "tomando aire",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cortando la hoja",
+      "target": "waka",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mentir",
+      "target": "cami-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cerdo (Animal mamifero usado para la producción de carne)",
+      "target": "KuÇxi",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La oreja",
+      "target": "thūwa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deeni",
+      "target": "la cama",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "atyj tel",
+      "target": "el telar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "twaaca’ca-",
+      "target": "cortar en varios pedazos",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "pedazo por pedazo",
+      "target": "pe'lpe'la",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "dar un paso",
+      "target": "Chavi-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "enviar saludos",
+      "target": "Wefxakaah",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Nadando?",
+      "target": "pehnd",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El ojo",
+      "target": "jaɸj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Humo",
+      "target": "aj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Molino",
+      "target": "mllinu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Derecho (derecho o recto)",
+      "target": "cu’le",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Luchando",
+      "target": "puj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Desvelar?",
+      "target": "cdeeje'jmée-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La boca",
+      "target": "juwe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’cy",
+      "target": "El Higado",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice el telar?",
+      "target": "atyj tel",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "aj",
+      "target": "Humo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Casa (Hogar o refugio donde sobreviven con sus familias)",
+      "target": "yat",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: trapo",
+      "target": "atjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Aruñando",
+      "target": "patsjitsji",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Permitir enterrar",
+      "target": "caapenda’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Castellano",
+      "target": "llinu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Motor",
+      "target": "sdaanda-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le'ch",
+      "target": "Pequeño",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La espalda",
+      "target": "tsindz",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Pagar",
+      "target": "dewe-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Dormir",
+      "target": "dej-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Sol (Luz solar en Nasa Yuwe)",
+      "target": "sec",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mhi",
+      "target": "Trabajando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "tuŋgj",
+      "target": "Tomando agua",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "luuch le’chcue",
+      "target": "bebé",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Comprometida",
+      "target": "iimi’ya’ passa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "perro (animal doméstico en Nasa Yuwe)",
+      "target": "alku",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cu’le’j-",
+      "target": "Enderezar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Paramo",
+      "target": "We'pe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Luna",
+      "target": "a’te",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: tiempos anteriores",
+      "target": "maantey",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "pagayu’yu-",
+      "target": "Mirar arriba muchas veces",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: mono",
+      "target": "micu",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ma'wẽnva",
+      "target": "cuando quiera",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Después",
+      "target": "e’su",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Casarse",
+      "target": "iimi’-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Rezar",
+      "target": "lisáa-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tiempos anteriores",
+      "target": "maantey",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: periquillo",
+      "target": "well le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Enfermedad",
+      "target": "wee",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice enflaquecerse?",
+      "target": "talli-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice ¡Entre!?",
+      "target": "me’cawe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "bebé",
+      "target": "luuch le’chcue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "e’su",
+      "target": "Después",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "madre",
+      "target": "mama",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Agua (Elemento vital en la vida en Nasa Yuwe)",
+      "target": "yu'",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "caapenda’j-",
+      "target": "Permitir enterrar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice sombrero?",
+      "target": "Çxwa'",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mandar reunirse?",
+      "target": "caapcjaacje’je-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La astilla?",
+      "target": "fytũu pe'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "iimi’ya’ passa",
+      "target": "Comprometida",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El limón",
+      "target": "llimún",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La mano",
+      "target": "kuse",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Carrizo de guadua?",
+      "target": "sllimum",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’cawe",
+      "target": "¡Entre!",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mirar arriba muchas veces",
+      "target": "pagayu’yu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Paramo?",
+      "target": "We'pe",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mityj tjũ’wẽ",
+      "target": "Orilla de la olla",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Castellano (idioma)",
+      "target": "llinu",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Como quiera",
+      "target": "ma'wẽva",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cabra",
+      "target": "kapla",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Gato?",
+      "target": "mish",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "fytũu pe'la",
+      "target": "La astilla",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Jugando",
+      "target": "puesej",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mirar arriba muchas veces?",
+      "target": "pagayu’yu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cuando",
+      "target": "bagach",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "sllimum",
+      "target": "Carrizo de guadua",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Motor (verbo intransitivo de zumbar o describir el ruido que hacen ciertas cosas)",
+      "target": "sdaanda-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice primero, antes, anteriormente?",
+      "target": "nyafy",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El Higado",
+      "target": "me’cy",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Durmiendo",
+      "target": "ndeeh",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "sombrero",
+      "target": "Çxwa'",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la cobija",
+      "target": "deepa’chni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "echar",
+      "target": "ãshi’sh-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cantando",
+      "target": "mem",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: bostezar",
+      "target": "dejway-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice fondo de la olla?",
+      "target": "mityj yuc",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Enderezar",
+      "target": "cu’le’j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "soltera",
+      "target": "nmi’ ji’pjmeesa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "escuela",
+      "target": "Piya yat",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "a’te luuch",
+      "target": "Luna nueva",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mojado?",
+      "target": "le’leni",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mem",
+      "target": "Cantando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Orilla de la olla?",
+      "target": "mityj tjũ’wẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’juwe",
+      "target": "¡Ande!",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: madre",
+      "target": "mama",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mojar",
+      "target": "le’le-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: enviar saludos",
+      "target": "Wefxakaah",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: gallina",
+      "target": "altalx",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "liviano",
+      "target": "deujmée",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "kuse",
+      "target": "La mano",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Casa",
+      "target": "yat",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "como",
+      "target": "ma'wẽ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: tomando aire",
+      "target": "üse",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Luchando?",
+      "target": "puj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "jycaasa",
+      "target": "Gobernante",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Blanco",
+      "target": "wagás",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice pañales?",
+      "target": "mell",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: disminuir",
+      "target": "le'chi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la manteca (grasa natural con la que se cocina)",
+      "target": "mdeegá",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice sueño?",
+      "target": "deewẽeni",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deepa’chni",
+      "target": "la cobija",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "periquillo",
+      "target": "well le’chcue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "olla",
+      "target": "mityj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Un rato",
+      "target": "le'chcuẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ma'wẽva",
+      "target": "Como quiera",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ãshi’sh-",
+      "target": "echar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "maantey",
+      "target": "tiempos anteriores",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Libro?",
+      "target": "libru",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice el/la niño/a?",
+      "target": "le'chcuesa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Motor?",
+      "target": "sdaanda-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Pequeño",
+      "target": "le'ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mosquito?",
+      "target": "apj le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: el telar",
+      "target": "atyj tel",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La astilla",
+      "target": "fytũu pe'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mosquito",
+      "target": "apj le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice la cama?",
+      "target": "deeni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Motor",
+      "target": "sdaanda-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: perro",
+      "target": "alku",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El Higado",
+      "target": "me’cy",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "bagach",
+      "target": "Cuando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Sol?",
+      "target": "sec",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Libro",
+      "target": "libru",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: sombrero",
+      "target": "Çxwa'",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Enderezar",
+      "target": "cu’le’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: permitir destruir",
+      "target": "caaiviitu’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "tyiclli",
+      "target": "tigrillo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Lulo",
+      "target": "mutcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: partir",
+      "target": "pe’ltende-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tiempos anteriores (adverbio tiempos anteriores)",
+      "target": "maantey",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mentir",
+      "target": "cami-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cami-",
+      "target": "Mentir",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El ulluco",
+      "target": "shwi'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Piedra del molino",
+      "target": "mllinu cuet",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La nariz",
+      "target": "įtsh",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "puesej",
+      "target": "Jugando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice cuando quiera?",
+      "target": "ma'wẽnva",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "bostezar",
+      "target": "dejway-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El resandero",
+      "target": "lisasá",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice quebrar?",
+      "target": "chcandende-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Caminando",
+      "target": "uʔ",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Carrizo de guadua",
+      "target": "sllimum",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El ojo",
+      "target": "jaɸj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice ¿cuando??",
+      "target": "ma'wẽn",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Miercoles",
+      "target": "mielcules",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Trabajando",
+      "target": "mhi",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Rodillas?",
+      "target": "hjūkwet",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Danta",
+      "target": "jimba cjũch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: por las calles",
+      "target": "clliicjunsu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Trabajando?",
+      "target": "mhi",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "a’te",
+      "target": "Luna",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Calle (la calle, callejon)",
+      "target": "clliicjun",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "shwi'la",
+      "target": "El ulluco",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Enfermedad?",
+      "target": "wee",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tener sueño (verbo intransitivo\n\ntener sueño)",
+      "target": "deewẽe-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mirar arriba",
+      "target": "pagay-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Se cayó",
+      "target": "wete",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Comprometida?",
+      "target": "iimi’ya’ passa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Castellano",
+      "target": "llinu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Diente",
+      "target": "kiʔth",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "rana",
+      "target": "sap le’chue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Derecho?",
+      "target": "cu’le",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cortando la hoja?",
+      "target": "waka",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "partir",
+      "target": "pe’ltende-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "mono",
+      "target": "micu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¡Ande!",
+      "target": "me’juwe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mdeegá",
+      "target": "la manteca",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El ulluco (planta comestible)",
+      "target": "shwi'la",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ma'wẽn",
+      "target": "¿cuando?",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El ulluco",
+      "target": "shwi'la",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Calle?",
+      "target": "clliicjun",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Tejido trenzado",
+      "target": "calli",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "caapiqui’ji-",
+      "target": "Permitir acompañar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Blanco (De raza blanca)",
+      "target": "wagás",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Carrizo de guadua",
+      "target": "sllimum",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Permitir entrar y sentarse?",
+      "target": "cayachiji´j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La espalda?",
+      "target": "tsindz",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cjã’sh le’ch",
+      "target": "Grillo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "nmi’",
+      "target": "Esposo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Dormilon?",
+      "target": "denzh",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Miercoles?",
+      "target": "mielcules",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "caapcjaacje’je-",
+      "target": "Mandar reunirse",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Linaje (el linaje, la raza o el descendencia de una persona)",
+      "target": "ji'j",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Pagar",
+      "target": "dewe-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "disminuir (verbo intransitivo\n\n(Español) mermar, disminuir, encogerse)",
+      "target": "le'chi-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "trapo",
+      "target": "atjni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Un rato",
+      "target": "le'chcuẽ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Armadillo",
+      "target": "shita",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: cortar en varios pedazos",
+      "target": "twaaca’ca-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: no tener ganas",
+      "target": "wa'lu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice liviano?",
+      "target": "deujmée",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Humo?",
+      "target": "aj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "dar un paso (Verbo transitivo de dar un paso)",
+      "target": "Chavi-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Lulo?",
+      "target": "mutcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Dormilon",
+      "target": "denzh",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "linterna",
+      "target": "Çaam kweetsa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice la naranja?",
+      "target": "llima",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Permitir entrar y sentarse",
+      "target": "cayachiji´j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Pulmon",
+      "target": "me’cyshũ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mish",
+      "target": "Gato",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Dormir?",
+      "target": "dej-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le’chle’ch",
+      "target": "Un ratico",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Gato",
+      "target": "mish",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "ponerse derecho ((Spanish) ponerse derecho, recto, empinarse)",
+      "target": "le’ya’-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "sueño",
+      "target": "deewẽeni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Desvelar (No dejar dormir)",
+      "target": "cdeeje'jmée-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Raton",
+      "target": "unza le’ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: como",
+      "target": "ma'wẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Pequeño",
+      "target": "le'ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice escuela?",
+      "target": "Piya yat",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Humedo?",
+      "target": "le’le",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La boca?",
+      "target": "juwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¡Entre!",
+      "target": "me’cawe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Después?",
+      "target": "e’su",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Esposo",
+      "target": "nmi’",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Hacer bostezar",
+      "target": "cdeewayi'j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Rodillas",
+      "target": "hjūkwet",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Comiendo manzana",
+      "target": "ūʔ",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: !Hola!",
+      "target": "ewchacue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Niño?",
+      "target": "lutsj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Español (idioma)",
+      "target": "wagas yuwe",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cu’le",
+      "target": "Derecho",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: quebrar",
+      "target": "chcandende-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Linaje",
+      "target": "ji'j",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Amigo?",
+      "target": "namicu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice ponerse derecho?",
+      "target": "le’ya’-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "disminuir",
+      "target": "le'chi-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: pañales",
+      "target": "mell",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ewchacue",
+      "target": "!Hola!",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "no tener ganas",
+      "target": "wa'lu-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Humedo",
+      "target": "le’le",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wagás",
+      "target": "Blanco",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice pedazo por pedazo?",
+      "target": "pe'lpe'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mentir?",
+      "target": "cami-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cortando la hoja",
+      "target": "waka",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "dej-",
+      "target": "Dormir",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice tomando aire?",
+      "target": "üse",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: fondo de la olla",
+      "target": "mityj yuc",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mutcue",
+      "target": "Lulo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "nyafy",
+      "target": "primero, antes, anteriormente",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Casa?",
+      "target": "yat",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice disminuir?",
+      "target": "le'chi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "primero, antes, anteriormente",
+      "target": "nyafy",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Descargar",
+      "target": "spãash-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Pulmon",
+      "target": "me’cyshũ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice por las calles?",
+      "target": "clliicjunsu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El Higado?",
+      "target": "me’cy",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mityjáj-",
+      "target": "Cocinar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice hola?",
+      "target": "ewcha",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Comprometida",
+      "target": "iimi’ya’ passa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Calle",
+      "target": "clliicjun",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la cobija (manta con la que se cubren del frio en las noches)",
+      "target": "deepa’chni",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice tigrillo?",
+      "target": "tyiclli",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El ulluco?",
+      "target": "shwi'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Pagar?",
+      "target": "dewe-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "alku",
+      "target": "perro",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wee",
+      "target": "Enfermedad",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cantando",
+      "target": "mem",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "quebrar",
+      "target": "chcandende-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El resandero?",
+      "target": "lisasá",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Corriendo?",
+      "target": "wuwu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: escuela",
+      "target": "Piya yat",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Grillo",
+      "target": "cjã’sh le’ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "chcandende-",
+      "target": "quebrar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Retorcer",
+      "target": "me’mu-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wuwu",
+      "target": "Corriendo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Piedra del molino",
+      "target": "mllinu cuet",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Rezar",
+      "target": "lisáa-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Un ratico (un momento)",
+      "target": "le’chle’ch",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Grillo",
+      "target": "cjã’sh le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Fumando cigarrillo",
+      "target": "wēhtsjandzja",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Descargar?",
+      "target": "spãash-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "sueño (participio pasado\n\nsueño)",
+      "target": "deewẽeni",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "yu'",
+      "target": "Agua",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la manteca",
+      "target": "mdeegá",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Como quiera?",
+      "target": "ma'wẽva",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice perro?",
+      "target": "alku",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "patsjitsji",
+      "target": "Aruñando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ukawahkj",
+      "target": "Empujando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La boca",
+      "target": "juwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "altalx",
+      "target": "gallina",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cuando?",
+      "target": "bagach",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "puj",
+      "target": "Luchando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: bebé",
+      "target": "luuch le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Sabor de humo?",
+      "target": "ajaj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Permitir acompañar",
+      "target": "caapiqui’ji-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Luchando",
+      "target": "puj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice echar?",
+      "target": "ãshi’sh-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "clliicjun",
+      "target": "Calle",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "bostezar (verbo intransitivo\n\n(Español) bostezar)",
+      "target": "dejway-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Dormir (verbo intransitivo\n\nDormir, acostarse)",
+      "target": "dej-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice como?",
+      "target": "ma'wẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Luna",
+      "target": "a’te",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "hola (Expresión de saludo a un hombre)",
+      "target": "ewcha",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mirar arriba muchas veces",
+      "target": "pagayu’yu-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La oreja",
+      "target": "thūwa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Agua",
+      "target": "yu'",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: hola",
+      "target": "ewcha",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Tranca (algo para bloquear o cerrar)",
+      "target": "atjni",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Danta?",
+      "target": "jimba cjũch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cantando?",
+      "target": "mem",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "jaɸj",
+      "target": "El ojo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "por las calles",
+      "target": "clliicjunsu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "liviano (adjetivo: algo que no pesa demasiado)",
+      "target": "deujmée",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Guatin (agutí, guatín (mamífero roedor))",
+      "target": "ñu’py le’chcue",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "weŋts…",
+      "target": ". Soplando aire",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¡Vaya!",
+      "target": "me’jwe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Dormilon",
+      "target": "denzh",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La astilla",
+      "target": "fytũu pe'la",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tener sueño",
+      "target": "deewẽe-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Permitir enterrar",
+      "target": "caapenda’j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: la cama",
+      "target": "deeni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice trapo?",
+      "target": "atjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "pañales",
+      "target": "mell",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "bebé (criatura/ Bebé)",
+      "target": "luuch le’chcue",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: ¡Entre!",
+      "target": "me’cawe",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ñu’py le’chcue",
+      "target": "Guatin",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "atjni",
+      "target": "Tranca",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ewcha",
+      "target": "hola",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "lisáa-",
+      "target": "Rezar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mllinu",
+      "target": "Molino",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Tranca",
+      "target": "atjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "dar varios pasos (verbo transitivo de dar varios pasos)",
+      "target": "chavi’vi-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cerdo?",
+      "target": "KuÇxi",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Permitir acompañar?",
+      "target": "caapiqui’ji-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El hueso",
+      "target": "ndjiʔth",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: liviano",
+      "target": "deujmée",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Rodillas",
+      "target": "hjūkwet",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "apjni",
+      "target": "Cerrado",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "iimi’-",
+      "target": "Casarse",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le'chcuẽ",
+      "target": "Un rato",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Como quiera",
+      "target": "ma'wẽva",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice transnochar?",
+      "target": "deepang-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Armadillo",
+      "target": "shita",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "iimi’wa’j atyj",
+      "target": "La ropa de la boda",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Diente",
+      "target": "kiʔth",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: sueño",
+      "target": "deewẽeni",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "Wefxakaah",
+      "target": "enviar saludos",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Enderezar?",
+      "target": "cu’le’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Rezar?",
+      "target": "lisáa-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: la naranja",
+      "target": "llima",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: enflaquecerse",
+      "target": "talli-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El ojo?",
+      "target": "jaɸj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "shita",
+      "target": "Armadillo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Molino",
+      "target": "mllinu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "perro",
+      "target": "alku",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Tomando agua",
+      "target": "tuŋgj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wa'lu-",
+      "target": "no tener ganas",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deewẽe-",
+      "target": "tener sueño",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El resandero",
+      "target": "lisasá",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "sdaanda-",
+      "target": "Motor",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mityj",
+      "target": "olla",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "transnochar",
+      "target": "deepang-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cerrado",
+      "target": "apjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "namicu",
+      "target": "Amigo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "llinu",
+      "target": "Castellano",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cerdo",
+      "target": "KuÇxi",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Niño",
+      "target": "lutsj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "Çxwa'",
+      "target": "sombrero",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Derecho",
+      "target": "cu’le",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Dejar pasar más tiempo",
+      "target": "caytjacue´j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mirar arriba?",
+      "target": "pagay-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Luna nueva?",
+      "target": "a’te luuch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Caminando?",
+      "target": "uʔ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "sap le’chue",
+      "target": "rana",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El limón",
+      "target": "llimún",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: ¡Vaya!",
+      "target": "me’jwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice no tener ganas?",
+      "target": "wa'lu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Desvelar",
+      "target": "cdeeje'jmée-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Sabor de humo",
+      "target": "ajaj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice olla?",
+      "target": "mityj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Guatin",
+      "target": "ñu’py le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mandar reunirse",
+      "target": "caapcjaacje’je-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "waka",
+      "target": "Cortando la hoja",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "gallina (animal de granja que produce huevos)",
+      "target": "altalx",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "pe’ltende-",
+      "target": "partir",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deujmée",
+      "target": "liviano",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Niño",
+      "target": "lutsj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "quebrar (quebrarse uno o varios huesos)",
+      "target": "chcandende-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Raton?",
+      "target": "unza le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La mano",
+      "target": "kuse",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "el telar",
+      "target": "atyj tel",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Trabajando",
+      "target": "mhi",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice ¡Ande!?",
+      "target": "me’juwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice permitir destruir?",
+      "target": "caaiviitu’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mell",
+      "target": "pañales",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "micu",
+      "target": "mono",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El perro latiendo?",
+      "target": "βjihk",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mojado",
+      "target": "le’leni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "cuando quiera (Cuando quiera/ cualquier hora)",
+      "target": "ma'wẽnva",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "nmi’ ji’pjmeesa",
+      "target": "soltera",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Dormir",
+      "target": "dej-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Pequeño?",
+      "target": "le'ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "chavi’vi-",
+      "target": "dar varios pasos",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "pe'lpe'la",
+      "target": "pedazo por pedazo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Descargar (bajar o descargar uno o varios bultos)",
+      "target": "spãash-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Blanco?",
+      "target": "wagás",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Nadando",
+      "target": "pehnd",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Casarse",
+      "target": "iimi’-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mirar arriba",
+      "target": "pagay-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La ropa de la boda",
+      "target": "iimi’wa’j atyj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Esposo",
+      "target": "nmi’",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "cortar en varios pedazos",
+      "target": "twaaca’ca-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La ropa de la boda",
+      "target": "iimi’wa’j atyj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cayachiji´j-",
+      "target": "Permitir entrar y sentarse",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice linterna?",
+      "target": "Çaam kweetsa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice dar un paso?",
+      "target": "Chavi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’cyshũ",
+      "target": "Pulmon",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cuando",
+      "target": "bagach",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "enflaquecerse",
+      "target": "talli-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice prueba_db?",
+      "target": "test_mysql",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: olla",
+      "target": "mityj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "test_mysql",
+      "target": "prueba_db",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Esposo (esposo/marido)",
+      "target": "nmi’",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Mojar?",
+      "target": "le’le-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cerdo",
+      "target": "KuÇxi",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Miercoles",
+      "target": "mielcules",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: ponerse derecho",
+      "target": "le’ya’-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La ropa de la boda?",
+      "target": "iimi’wa’j atyj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "pehnd",
+      "target": "Nadando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cocinar",
+      "target": "mityjáj-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El perro latiendo",
+      "target": "βjihk",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mojado",
+      "target": "le’leni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Empujando",
+      "target": "ukawahkj",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Se cayó",
+      "target": "wete",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Gobernante",
+      "target": "jycaasa",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "thūwa",
+      "target": "La oreja",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "!Hola!",
+      "target": "ewchacue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Retorcer?",
+      "target": "me’mu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿cuando? (adverbio\n\n(Español) cuando, ¿cuándo?, ¿a qué horas?)",
+      "target": "ma'wẽn",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: la manteca",
+      "target": "mdeegá",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "permitir destruir",
+      "target": "caaiviitu’j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le'chcuesa",
+      "target": "el/la niño/a",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "kapla",
+      "target": "Cabra",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "hola",
+      "target": "ewcha",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "calli",
+      "target": "Tejido trenzado",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "talli-",
+      "target": "enflaquecerse",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "kiʔth",
+      "target": "Diente",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La nariz?",
+      "target": "įtsh",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Tomando agua?",
+      "target": "tuŋgj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Retorcer",
+      "target": "me’mu-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "apj le’ch",
+      "target": "Mosquito",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le'chi-",
+      "target": "disminuir",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Luna nueva",
+      "target": "a’te luuch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice la cobija?",
+      "target": "deepa’chni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "prueba_db (Palabra de prueba para MySQL)",
+      "target": "test_mysql",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "enflaquecerse (Bajar de peso)",
+      "target": "talli-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "linterna (Objeto que produce luz mediante energía)",
+      "target": "Çaam kweetsa",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Nadando",
+      "target": "pehnd",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Gobernante?",
+      "target": "jycaasa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: el/la niño/a",
+      "target": "le'chcuesa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: cuando quiera",
+      "target": "ma'wẽnva",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Vomitando",
+      "target": "puŋga",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ma'wẽ",
+      "target": "como",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "transnochar (verbo intransitivo\n\n(Español) demostrar sueño, transnochar)",
+      "target": "deepang-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mosquito (el mosquito o insecto volador pequeño)",
+      "target": "apj le’ch",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la naranja",
+      "target": "llima",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "lisasá",
+      "target": "El resandero",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Gato",
+      "target": "mish",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice soltera?",
+      "target": "nmi’ ji’pjmeesa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice . Soplando aire?",
+      "target": "weŋts…",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Aruñando",
+      "target": "patsjitsji",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wete",
+      "target": "Se cayó",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "echar (verbo transitivo de echar algo)",
+      "target": "ãshi’sh-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "unza le’ch",
+      "target": "Raton",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cerrado",
+      "target": "apjni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ndeeh",
+      "target": "Durmiendo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deepang-",
+      "target": "transnochar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Derecho",
+      "target": "cu’le",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Luna?",
+      "target": "a’te",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Luna nueva",
+      "target": "a’te luuch",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’mu-",
+      "target": "Retorcer",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "Piya yat",
+      "target": "escuela",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "fondo de la olla",
+      "target": "mityj yuc",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cabra (Animal mamifero herbívoro)",
+      "target": "kapla",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "jimba cjũch",
+      "target": "Danta",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "El hueso",
+      "target": "ndjiʔth",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Empujando?",
+      "target": "ukawahkj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Permitir acompañar",
+      "target": "caapiqui’ji-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "KuÇxi",
+      "target": "Cerdo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Enfermedad",
+      "target": "wee",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Jugando",
+      "target": "puesej",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Danta",
+      "target": "jimba cjũch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Caminando",
+      "target": "uʔ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Libro",
+      "target": "libru",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El limón?",
+      "target": "llimún",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Casa",
+      "target": "yat",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Tranca",
+      "target": "atjni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Vomitando",
+      "target": "puŋga",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le’leni",
+      "target": "Mojado",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice periquillo?",
+      "target": "well le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: transnochar",
+      "target": "deepang-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Orilla de la olla",
+      "target": "mityj tjũ’wẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mielcules",
+      "target": "Miercoles",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Español?",
+      "target": "wagas yuwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: . Soplando aire",
+      "target": "weŋts…",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Molino?",
+      "target": "mllinu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "el/la niño/a",
+      "target": "le'chcuesa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Aruñando?",
+      "target": "patsjitsji",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice ¡Vaya!?",
+      "target": "me’jwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Durmiendo?",
+      "target": "ndeeh",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Hacer bostezar (hacer sentir a una persona un sentimiento de cansancio/pereza)",
+      "target": "cdeewayi'j-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Casarse?",
+      "target": "iimi’-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "deewẽeni",
+      "target": "sueño",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: tener sueño",
+      "target": "deewẽe-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Sol",
+      "target": "sec",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Amigo",
+      "target": "namicu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice cortar en varios pedazos?",
+      "target": "twaaca’ca-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: La espalda",
+      "target": "tsindz",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: rana",
+      "target": "sap le’chue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "!Hola! (expresión de saludo a una mujer o a varias personas)",
+      "target": "ewchacue",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice rana?",
+      "target": "sap le’chue",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "clliicjunsu",
+      "target": "por las calles",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tigrillo (animal felino silvestre)",
+      "target": "tyiclli",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tomando aire",
+      "target": "üse",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "escuela (Lugar de aprendizaje)",
+      "target": "Piya yat",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Amigo",
+      "target": "namicu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Tejido trenzado?",
+      "target": "calli",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "dar varios pasos",
+      "target": "chavi’vi-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Español",
+      "target": "wagas yuwe",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Hacer bostezar",
+      "target": "cdeewayi'j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Permitir enterrar?",
+      "target": "caapenda’j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Fumando cigarrillo",
+      "target": "wēhtsjandzja",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "La nariz",
+      "target": "įtsh",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Fumando cigarrillo?",
+      "target": "wēhtsjandzja",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Castellano?",
+      "target": "llinu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: echar",
+      "target": "ãshi’sh-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ajaj",
+      "target": "Sabor de humo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: la cobija",
+      "target": "deepa’chni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice madre?",
+      "target": "mama",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "wēhtsjandzja",
+      "target": "Fumando cigarrillo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: dar varios pasos",
+      "target": "chavi’vi-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Tomando agua",
+      "target": "tuŋgj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cdeeje'jmée-",
+      "target": "Desvelar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice mono?",
+      "target": "micu",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "tsindz",
+      "target": "La espalda",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: prueba_db",
+      "target": "test_mysql",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "tsjinda",
+      "target": "Pie",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ūʔ",
+      "target": "Comiendo manzana",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La oreja?",
+      "target": "thūwa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice tiempos anteriores?",
+      "target": "maantey",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "yat",
+      "target": "Casa",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice bebé?",
+      "target": "luuch le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Blanco",
+      "target": "wagás",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: soltera",
+      "target": "nmi’ ji’pjmeesa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Dejar pasar más tiempo?",
+      "target": "caytjacue´j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Armadillo?",
+      "target": "shita",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Agua",
+      "target": "yu'",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Pie?",
+      "target": "tsjinda",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Pie",
+      "target": "tsjinda",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "dewe-",
+      "target": "Pagar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice partir?",
+      "target": "pe’ltende-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: linterna",
+      "target": "Çaam kweetsa",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: primero, antes, anteriormente",
+      "target": "nyafy",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Luna (Luna/mes)",
+      "target": "a’te",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Sabor de humo",
+      "target": "ajaj",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "dejway-",
+      "target": "bostezar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Corriendo",
+      "target": "wuwu",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: El perro latiendo",
+      "target": "βjihk",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: ¿cuando?",
+      "target": "ma'wẽn",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: ¡Ande!",
+      "target": "me’juwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Enderezar (1. enderezar, alinear 2. rectificar)",
+      "target": "cu’le’j-",
+      "type": "contextual"
+    }
+  ],
+  "validation": [
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Paramo",
+      "target": "We'pe",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "įtsh",
+      "target": "La nariz",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "well le’chcue",
+      "target": "periquillo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Linaje",
+      "target": "ji'j",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "yu’le’ch",
+      "target": "el riachuelo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "denzh",
+      "target": "Dormilon",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cocinar?",
+      "target": "mityjáj-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿cuando?",
+      "target": "ma'wẽn",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mama",
+      "target": "madre",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Un ratico",
+      "target": "le’chle’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mllinu cuet",
+      "target": "Piedra del molino",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": ". Soplando aire",
+      "target": "weŋts…",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Un ratico?",
+      "target": "le’chle’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Agua?",
+      "target": "yu'",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Guatin",
+      "target": "ñu’py le’chcue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "cuando quiera",
+      "target": "ma'wẽnva",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Piedra del molino?",
+      "target": "mllinu cuet",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ndjiʔth",
+      "target": "El hueso",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le’ya’-",
+      "target": "ponerse derecho",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice !Hola!?",
+      "target": "ewchacue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Tejido trenzado",
+      "target": "calli",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mojar",
+      "target": "le’le-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Vomitando?",
+      "target": "puŋga",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Guatin?",
+      "target": "ñu’py le’chcue",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Dejar pasar más tiempo",
+      "target": "caytjacue´j-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Esposo?",
+      "target": "nmi’",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Hacer bostezar?",
+      "target": "cdeewayi'j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "prueba_db",
+      "target": "test_mysql",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Español",
+      "target": "wagas yuwe",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "la cama",
+      "target": "deeni",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Sol",
+      "target": "sec",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: el riachuelo",
+      "target": "yu’le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Un ratico",
+      "target": "le’chle’ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Lulo",
+      "target": "mutcue",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Mandar reunirse",
+      "target": "caapcjaacje’je-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "cdeewayi'j-",
+      "target": "Hacer bostezar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "caaiviitu’j-",
+      "target": "permitir destruir",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "mityj yuc",
+      "target": "fondo de la olla",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Pie",
+      "target": "tsjinda",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice La mano?",
+      "target": "kuse",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Después",
+      "target": "e’su",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "lutsj",
+      "target": "Niño",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "spãash-",
+      "target": "Descargar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "llima",
+      "target": "la naranja",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "ponerse derecho",
+      "target": "le’ya’-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "Çaam kweetsa",
+      "target": "linterna",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "sec",
+      "target": "Sol",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: pedazo por pedazo",
+      "target": "pe'lpe'la",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Durmiendo",
+      "target": "ndeeh",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: tigrillo",
+      "target": "tyiclli",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "βjihk",
+      "target": "El perro latiendo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "llimún",
+      "target": "El limón",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "uʔ",
+      "target": "Caminando",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Descargar",
+      "target": "spãash-",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Permitir entrar y sentarse",
+      "target": "cayachiji´j-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice tener sueño?",
+      "target": "deewẽe-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "We'pe",
+      "target": "Paramo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Cocinar",
+      "target": "mityjáj-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "sombrero (Objeto de protección solar)",
+      "target": "Çxwa'",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "el riachuelo",
+      "target": "yu’le’ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Comiendo manzana?",
+      "target": "ūʔ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "atjni",
+      "target": "trapo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "tigrillo",
+      "target": "tyiclli",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Gobernante (persona que manda o gobierna)",
+      "target": "jycaasa",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "caytjacue´j-",
+      "target": "Dejar pasar más tiempo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "primero, antes, anteriormente (adverbio,adjetivo, que indica el antes de una acción)",
+      "target": "nyafy",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Linaje?",
+      "target": "ji'j",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cerrado?",
+      "target": "apjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le’le",
+      "target": "Humedo",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Pagar (verbo transitivo)",
+      "target": "dewe-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "hjūkwet",
+      "target": "Rodillas",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Tranca?",
+      "target": "atjni",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice El hueso?",
+      "target": "ndjiʔth",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Desvelar",
+      "target": "cdeeje'jmée-",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "Chavi-",
+      "target": "dar un paso",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "libru",
+      "target": "Libro",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Empujando",
+      "target": "ukawahkj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Orilla de la olla",
+      "target": "mityj tjũ’wẽ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "le’le-",
+      "target": "Mojar",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Pulmon?",
+      "target": "me’cyshũ",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "ji'j",
+      "target": "Linaje",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "juwe",
+      "target": "La boca",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Un rato?",
+      "target": "le'chcuẽ",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Jugando?",
+      "target": "puesej",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice gallina?",
+      "target": "altalx",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Comiendo manzana",
+      "target": "ūʔ",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Humo",
+      "target": "aj",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mosquito",
+      "target": "apj le’ch",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Humedo (superficie levemente mojada)",
+      "target": "le’le",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Gobernante",
+      "target": "jycaasa",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Cabra",
+      "target": "kapla",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Cabra?",
+      "target": "kapla",
+      "type": "template"
+    },
+    {
+      "source_lang": "nasa_yuwe",
+      "target_lang": "spanish",
+      "source": "me’jwe",
+      "target": "¡Vaya!",
+      "type": "inverse"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Corriendo",
+      "target": "wuwu",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "cortar en varios pedazos (cortar algo en varios pedazos)",
+      "target": "twaaca’ca-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice enviar saludos?",
+      "target": "Wefxakaah",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Después (adverbio después (posterioridad de tiempo))",
+      "target": "e’su",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice bostezar?",
+      "target": "dejway-",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Mojar (mojar/regar)",
+      "target": "le’le-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "Traduce: Raton",
+      "target": "unza le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Grillo?",
+      "target": "cjã’sh le’ch",
+      "type": "template"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "gallina",
+      "target": "altalx",
+      "type": "direct"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "partir (verbo transitivo de partir en varios pedazos, despedazar)",
+      "target": "pe’ltende-",
+      "type": "contextual"
+    },
+    {
+      "source_lang": "spanish",
+      "target_lang": "nasa_yuwe",
+      "source": "¿Cómo se dice Diente?",
+      "target": "kiʔth",
+      "type": "template"
+    }
+  ]
+}

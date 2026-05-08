@@ -1,0 +1,5 @@
+{
+  "state": "already_downloaded",
+  "message": "Los pesos del modelo ya están descargados.",
+  "model_path": "c:\\Users\\brand\\USTATranslatorPaes-development\\models\\nllb-200-distilled-600M"
+}

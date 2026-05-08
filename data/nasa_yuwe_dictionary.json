@@ -1,0 +1,646 @@
+{
+    "dar varios pasos": {
+        "traduccion": "chavi’vi-",
+        "explanation": "verbo transitivo de dar varios pasos",
+        "estado": "Verificado Diccionario"
+    },
+
+    "dar un paso": {
+        "traduccion":"Chavi-",
+        "explanation": "Verbo transitivo de dar un paso",
+        "estado":"Verificado Diccionario"
+    },
+
+    "Casa": {
+        "traduccion": "yat",
+        "explanation": "Hogar o refugio donde sobreviven con sus familias",
+        "estado":"Verificado Diccionario"
+    },
+
+    "escuela": {
+        "traduccion": "Piya yat",
+        "explanation": "Lugar de aprendizaje",
+        "estado": "No Verificado"
+    },
+
+    "perro": {
+        "traduccion": "alku",
+        "explanation": "animal doméstico en Nasa Yuwe",
+        "estado":"Verificado Diccionario"
+    },
+
+    "gallina": {
+        "traduccion": "altalx",
+        "explanation": "animal de granja que produce huevos",
+        "estado":"No Verificado"
+    },
+
+    "Cabra": {
+        "traduccion": "kapla",
+        "explanation": "Animal mamifero herbívoro",
+        "estado":"No Verificado"
+
+    },
+
+    "Cerdo": {
+        "traduccion": "KuÇxi",
+        "explanation": "Animal mamifero usado para la producción de carne"
+        
+    },
+    "sombrero": {
+        "traduccion": "Çxwa'",
+        "explanation": "Objeto de protección solar"
+    },
+    "linterna": {
+        "traduccion": "Çaam kweetsa",
+        "explanation": "Objeto que produce luz mediante energía"
+    },
+    "hola": {
+        "traduccion": "ewcha",
+        "explanation": "Expresión de saludo a un hombre"
+    },
+    "Hola": {
+        "traduccion": "ewcha",
+        "explanation": "Expresión de saludo a un hombre"
+    },
+    "!Hola! ": {
+        "traduccion": "ewchacue",
+        "explanation": "expresión de saludo a una mujer o a varias personas"
+    },
+    "Motor": {
+        "traduccion": "sdaanda-",
+        "explanation": "verbo intransitivo de zumbar o describir el ruido que hacen ciertas cosas"
+    },
+    "Agua": {
+        "traduccion": "yu'",
+        "explanation": "Elemento vital en la vida en Nasa Yuwe"
+    },
+    "Sol": {
+        "traduccion": "sec",
+        "explanation": "Luz solar en Nasa Yuwe"
+    },
+    "quebrar": {
+        "traduccion": "chcandende-",
+        "explanation": "quebrarse uno o varios huesos"
+    },
+    "Descargar": {
+        "traduccion": "spãash-",
+        "explanation": "bajar o descargar uno o varios bultos"
+    },
+    "cortar en varios pedazos": {
+        "traduccion": "twaaca’ca-",
+        "explanation": "cortar algo en varios pedazos"
+    },
+    "primero, antes, anteriormente": {
+        "traduccion": "nyafy",
+        "explanation": "adverbio,adjetivo, que indica el antes de una acción"
+    },
+    "Gobernante": {
+        "traduccion": "jycaasa",
+        "explanation": "persona que manda o gobierna"
+    },
+    "Después": {
+        "traduccion": "e’su",
+        "explanation": "adverbio después (posterioridad de tiempo)"
+    },
+    "echar": {
+        "traduccion": "ãshi’sh-",
+        "explanation": "verbo transitivo de echar algo"
+    },
+    "partir": {
+        "traduccion": "pe’ltende-",
+        "explanation": "verbo transitivo de partir en varios pedazos, despedazar"
+    },
+    "tiempos anteriores": {
+        "traduccion": "maantey",
+        "explanation": "adverbio tiempos anteriores"
+    },
+    "transnochar": {
+        "traduccion": "deepang-",
+        "explanation": "verbo intransitivo\n\n(Español) demostrar sueño, transnochar"
+    },
+    "tener sueño": {
+        "traduccion": "deewẽe-",
+        "explanation": "verbo intransitivo\n\ntener sueño"
+    },
+    "sueño": {
+        "traduccion": "deewẽeni",
+        "explanation": "participio pasado\n\nsueño"
+    },
+    "Dormir": {
+        "traduccion": "dej-",
+        "explanation": "verbo intransitivo\n\nDormir, acostarse"
+    },
+    "bostezar": {
+        "traduccion": "dejway-",
+        "explanation": "verbo intransitivo\n\n(Español) bostezar"
+    },
+    "Dormilon": {
+        "traduccion": "denzh",
+        "explanation": "adjetivo que explica que una persona duerme mucho"
+    },
+    "liviano": {
+        "traduccion": "deujmée",
+        "explanation": "adjetivo: algo que no pesa demasiado"
+    },
+    "Pagar": {
+        "traduccion": "dewe-",
+        "explanation": "verbo transitivo"
+    },
+    "Desvelar": {
+        "traduccion": "cdeeje'jmée-",
+        "explanation": "No dejar dormir"
+    },
+    "Hacer bostezar": {
+        "traduccion": "cdeewayi'j-",
+        "explanation": "hacer sentir a una persona un sentimiento de cansancio/pereza"
+    },
+    "la manteca": {
+        "traduccion": "mdeegá",
+        "explanation": "grasa natural con la que se cocina"
+    },
+    "la cama": {
+        "traduccion": "deeni",
+        "explanation": "."
+    },
+    "la cobija": {
+        "traduccion": "deepa’chni",
+        "explanation": "manta con la que se cubren del frio en las noches"
+    },
+    "El ulluco": {
+        "traduccion": "shwi'la",
+        "explanation": "planta comestible"
+    },
+    "La astilla": {
+        "traduccion": "fytũu pe'la",
+        "explanation": "."
+    },
+    "pedazo por pedazo": {
+        "traduccion": "pe'lpe'la",
+        "explanation": "."
+    },
+    "Pequeño": {
+        "traduccion": "le'ch",
+        "explanation": "."
+    },
+    "Un rato": {
+        "traduccion": "le'chcuẽ",
+        "explanation": "."
+    },
+    "el/la niño/a": {
+        "traduccion": "le'chcuesa",
+        "explanation": "."
+    },
+    "disminuir": {
+        "traduccion": "le'chi-",
+        "explanation": "verbo intransitivo\n\n(Español) mermar, disminuir, encogerse"
+    },
+    "Un ratico": {
+        "traduccion": "le’chle’ch",
+        "explanation": "un momento"
+    },
+    "Humedo": {
+        "traduccion": "le’le",
+        "explanation": "superficie levemente mojada"
+    },
+    "Mojar": {
+        "traduccion": "le’le-",
+        "explanation": "mojar/regar"
+    },
+    "Mojado": {
+        "traduccion": "le’leni",
+        "explanation": "."
+    },
+    "ponerse derecho": {
+        "traduccion": "le’ya’-",
+        "explanation": "(Spanish) ponerse derecho, recto, empinarse"
+    },
+    "Mosquito": {
+        "traduccion": "apj le’ch",
+        "explanation": "el mosquito o insecto volador pequeño"
+    },
+    "rana": {
+        "traduccion": "sap le’chue",
+        "explanation": "."
+    },
+    "Raton": {
+        "traduccion": "unza le’ch",
+        "explanation": "."
+    },
+    "periquillo": {
+        "traduccion": "well le’chcue",
+        "explanation": "."
+    },
+    "bebé": {
+        "traduccion": "luuch le’chcue",
+        "explanation": "criatura/ Bebé"
+    },
+    "Derecho": {
+        "traduccion": "cu’le",
+        "explanation": "derecho o recto"
+    },
+    "Enderezar": {
+        "traduccion": "cu’le’j-",
+        "explanation": "1. enderezar, alinear 2. rectificar"
+    },
+    "el riachuelo": {
+        "traduccion": "yu’le’ch",
+        "explanation": "."
+    },
+    "Guatin": {
+        "traduccion": "ñu’py le’chcue",
+        "explanation": "agutí, guatín (mamífero roedor)"
+    },
+    "Grillo": {
+        "traduccion": "cjã’sh le’ch",
+        "explanation": "."
+    },
+    "Libro": {
+        "traduccion": "libru",
+        "explanation": "."
+    },
+    "Rezar": {
+        "traduccion": "lisáa-",
+        "explanation": "."
+    },
+    "El resandero": {
+        "traduccion": "lisasá",
+        "explanation": "."
+    },
+    "la naranja": {
+        "traduccion": "llima",
+        "explanation": "fruta"
+    },
+    "El limón": {
+        "traduccion": "llimún",
+        "explanation": "."
+    },
+    "Castellano": {
+        "traduccion": "llinu",
+        "explanation": "idioma"
+    },
+    "Calle": {
+        "traduccion": "clliicjun",
+        "explanation": "la calle, callejon"
+    },
+    "por las calles": {
+        "traduccion": "clliicjunsu",
+        "explanation": "."
+    },
+    "Molino": {
+        "traduccion": "mllinu",
+        "explanation": "."
+    },
+    "Piedra del molino": {
+        "traduccion": "mllinu cuet",
+        "explanation": "."
+    },
+    "Carrizo de guadua": {
+        "traduccion": "sllimum",
+        "explanation": "."
+    },
+    "Tejido trenzado": {
+        "traduccion": "calli",
+        "explanation": "."
+    },
+    "enflaquecerse": {
+        "traduccion": "talli-",
+        "explanation": "Bajar de peso"
+    },
+    "el telar": {
+        "traduccion": "atyj tel",
+        "explanation": "."
+    },
+    "Cerrado": {
+        "traduccion": "apjni",
+        "explanation": "."
+    },
+    "Tranca": {
+        "traduccion": "atjni",
+        "explanation": "algo para bloquear o cerrar"
+    },
+    "trapo": {
+        "traduccion": "atjni",
+        "explanation": "."
+    },
+    "pañales": {
+        "traduccion": "mell",
+        "explanation": "."
+    },
+    "Permitir acompañar": {
+        "traduccion": "caapiqui’ji-",
+        "explanation": "."
+    },
+    "Lulo": {
+        "traduccion": "mutcue",
+        "explanation": "fruta"
+    },
+    "tigrillo": {
+        "traduccion": "tyiclli",
+        "explanation": "animal felino silvestre"
+    },
+    "permitir destruir": {
+        "traduccion": "caaiviitu’j-",
+        "explanation": "."
+    },
+    "Mandar reunirse": {
+        "traduccion": "caapcjaacje’je-",
+        "explanation": "."
+    },
+    "Permitir enterrar": {
+        "traduccion": "caapenda’j-",
+        "explanation": "."
+    },
+    "Permitir entrar y sentarse": {
+        "traduccion": "cayachiji´j-",
+        "explanation": "."
+    },
+    "Dejar pasar más tiempo": {
+        "traduccion": "caytjacue´j-",
+        "explanation": "."
+    },
+    "Armadillo": {
+        "traduccion": "shita",
+        "explanation": "."
+    },
+    "no tener ganas": {
+        "traduccion": "wa'lu-",
+        "explanation": "."
+    },
+    "como": {
+        "traduccion": "ma'wẽ",
+        "explanation": "adverbio\n\n(español) como, ¿cómo?"
+    },
+    "¿cuando?": {
+        "traduccion": "ma'wẽn",
+        "explanation": "adverbio\n\n(Español) cuando, ¿cuándo?, ¿a qué horas?"
+    },
+    "cuando quiera": {
+        "traduccion": "ma'wẽnva",
+        "explanation": "Cuando quiera/ cualquier hora"
+    },
+    "Como quiera": {
+        "traduccion": "ma'wẽva",
+        "explanation": "."
+    },
+    "¡Entre!": {
+        "traduccion": "me’cawe",
+        "explanation": "."
+    },
+    "El Higado": {
+        "traduccion": "me’cy",
+        "explanation": "."
+    },
+    "Pulmon": {
+        "traduccion": "me’cyshũ",
+        "explanation": "."
+    },
+    "¡Vaya!": {
+        "traduccion": "me’jwe",
+        "explanation": "."
+    },
+    "¡Ande!": {
+        "traduccion": "me’juwe",
+        "explanation": "."
+    },
+    "Retorcer": {
+        "traduccion": "me’mu-",
+        "explanation": "."
+    },
+    "mono": {
+        "traduccion": "micu",
+        "explanation": "."
+    },
+    "Miercoles": {
+        "traduccion": "mielcules",
+        "explanation": "."
+    },
+    "Gato": {
+        "traduccion": "mish",
+        "explanation": "."
+    },
+    "olla": {
+        "traduccion": "mityj",
+        "explanation": "."
+    },
+    "Orilla de la olla": {
+        "traduccion": "mityj tjũ’wẽ",
+        "explanation": "."
+    },
+    "fondo de la olla": {
+        "traduccion": "mityj yuc",
+        "explanation": "."
+    },
+    "Cocinar": {
+        "traduccion": "mityjáj-",
+        "explanation": "."
+    },
+    "Esposo": {
+        "traduccion": "nmi’",
+        "explanation": "esposo/marido"
+    },
+    "soltera": {
+        "traduccion": "nmi’ ji’pjmeesa",
+        "explanation": "."
+    },
+    "Mentir": {
+        "traduccion": "cami-",
+        "explanation": "."
+    },
+    "Casarse": {
+        "traduccion": "iimi’-",
+        "explanation": "."
+    },
+    "La ropa de la boda": {
+        "traduccion": "iimi’wa’j atyj",
+        "explanation": "."
+    },
+    "Comprometida": {
+        "traduccion": "iimi’ya’ passa",
+        "explanation": "la novia/comprometida"
+    },
+    "Amigo": {
+        "traduccion": "namicu",
+        "explanation": "."
+    },
+    "Luna": {
+        "traduccion": "a’te",
+        "explanation": "Luna/mes"
+    },
+    "Danta": {
+        "traduccion": "jimba cjũch",
+        "explanation": "."
+    },
+    "madre": {
+        "traduccion": "mama",
+        "explanation": "."
+    },
+    "Humo": {
+        "traduccion": "aj",
+        "explanation": "."
+    },
+    "Sabor de humo": {
+        "traduccion": "ajaj",
+        "explanation": "."
+    },
+    "Luna nueva": {
+        "traduccion": "a’te luuch",
+        "explanation": "."
+    },
+    "Cuando": {
+        "traduccion": "bagach",
+        "explanation": "."
+    },
+    "Mirar arriba": {
+        "traduccion": "pagay-",
+        "explanation": "."
+    },
+    "Mirar arriba muchas veces": {
+        "traduccion": "pagayu’yu-",
+        "explanation": "."
+    },
+    "Blanco": {
+        "traduccion": "wagás",
+        "explanation": "De raza blanca"
+    },
+    "Español": {
+        "traduccion": "wagas yuwe",
+        "explanation": "idioma"
+    },
+    "Paramo": {
+        "traduccion": "We'pe",
+        "explanation": "."
+    },
+    "Enfermedad": {
+        "traduccion": "wee",
+        "explanation": "."
+    },
+    "enviar saludos": {
+        "traduccion": "Wefxakaah",
+        "explanation": "."
+    },
+    "tomando aire": {
+        "traduccion": "üse",
+        "explanation": "."
+    },
+    "Caminando": {
+        "traduccion": "uʔ",
+        "explanation": "."
+    },
+    "Vomitando": {
+        "traduccion": "puŋga",
+        "explanation": "."
+    },
+    "Jugando": {
+        "traduccion": "puesej",
+        "explanation": "."
+    },
+    "Nadando": {
+        "traduccion": "pehnd",
+        "explanation": "."
+    },
+    ". Soplando aire": {
+        "traduccion": "weŋts…",
+        "explanation": "."
+    },
+    "Fumando cigarrillo": {
+        "traduccion": "wēhtsjandzja",
+        "explanation": "."
+    },
+    "Durmiendo": {
+        "traduccion": "ndeeh",
+        "explanation": "."
+    },
+    "Cantando": {
+        "traduccion": "mem",
+        "explanation": "."
+    },
+    "Aruñando": {
+        "traduccion": "patsjitsji",
+        "explanation": "."
+    },
+    "Empujando": {
+        "traduccion": "ukawahkj",
+        "explanation": "."
+    },
+    "Corriendo": {
+        "traduccion": "wuwu",
+        "explanation": "."
+    },
+    "Se cayó": {
+        "traduccion": "wete",
+        "explanation": "."
+    },
+    "Luchando": {
+        "traduccion": "puj",
+        "explanation": "."
+    },
+    "Comiendo manzana": {
+        "traduccion": "ūʔ",
+        "explanation": "."
+    },
+    "Tomando agua": {
+        "traduccion": "tuŋgj",
+        "explanation": "."
+    },
+    "Trabajando": {
+        "traduccion": "mhi",
+        "explanation": "."
+    },
+    "Cortando la hoja": {
+        "traduccion": "waka",
+        "explanation": "."
+    },
+    "El perro latiendo": {
+        "traduccion": "βjihk",
+        "explanation": "."
+    },
+    "La espalda": {
+        "traduccion": "tsindz",
+        "explanation": "."
+    },
+    "La oreja": {
+        "traduccion": "thūwa",
+        "explanation": "."
+    },
+    "El ojo": {
+        "traduccion": "jaɸj",
+        "explanation": "."
+    },
+    "La mano": {
+        "traduccion": "kuse",
+        "explanation": "."
+    },
+    "Diente": {
+        "traduccion": "kiʔth",
+        "explanation": "."
+    },
+    "Pie": {
+        "traduccion": "tsjinda",
+        "explanation": "."
+    },
+    "Rodillas": {
+        "traduccion": "hjūkwet",
+        "explanation": "."
+    },
+    "La boca": {
+        "traduccion": "juwe",
+        "explanation": "."
+    },
+    "La nariz": {
+        "traduccion": "įtsh",
+        "explanation": "."
+    },
+    "Niño": {
+        "traduccion": "lutsj",
+        "explanation": "."
+    },
+    "El hueso": {
+        "traduccion": "ndjiʔth",
+        "explanation": "."
+    },
+    "Linaje": {
+        "traduccion": "ji'j",
+        "explanation": "el linaje, la raza o el descendencia de una persona"
+    }
+}

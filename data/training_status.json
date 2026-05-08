@@ -1,0 +1,12 @@
+{
+  "state": "training",
+  "message": "Época 1/5 — paso 231/293 — pérdida: 6.1069",
+  "epoch": 1,
+  "total_epochs": 5,
+  "step": 57,
+  "batch": 231,
+  "total_batches": 293,
+  "loss": 6.1069,
+  "best_loss": null,
+  "progress": 31
+}
